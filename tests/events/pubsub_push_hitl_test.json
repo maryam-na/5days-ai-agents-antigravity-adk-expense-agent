@@ -1,0 +1,8 @@
+{
+  "message": {
+    "data": "eyJhbW91bnQiOiAxNTAuMCwgInN1Ym1pdHRlciI6ICJhbGljZUBjb21wYW55LmNvbSIsICJjYXRlZ29yeSI6ICJzb2Z0d2FyZSIsICJkZXNjcmlwdGlvbiI6ICJJREUgTGljZW5zZSIsICJkYXRlIjogIjIwMjYtMDYtMDYifQ==",
+    "messageId": "local-hitl-test-001",
+    "attributes": {}
+  },
+  "subscription": "projects/local-project/subscriptions/expense-approval-sub"
+}
